@@ -6,8 +6,8 @@
 - **Kelas:** D
 
 ## 🔗 Tautan Akses
-- **Web App (Live):** `[NANTI ISI DENGAN LINK STREAMLIT KAMU]`
-- **Source Code (GitHub):** `[NANTI ISI DENGAN LINK GITHUB KAMU]`
+- **Web App (Live):** `https://sultan-finance-web-lm7uumrarv8dzhr4bjzjd8.streamlit.app/`
+- **Source Code (GitHub):** `https://github.com/bagassf09-ship-it/sultan-finance-web`
 
 ---
 
